@@ -4,6 +4,14 @@ A quarter-tone band in one instrument for the MPC: lead guitar, bass and drums o
 
 ![Anginotron's first page: the three triangle musicians play what you play](docs/screenshots/play.png)
 
+## Watch the tutorial
+
+[![Watch the Anginotron tutorial on YouTube](https://img.youtube.com/vi/DAPE9FkQ2UI/maxresdefault.jpg)](https://youtu.be/DAPE9FkQ2UI)
+
+[Anginotron tutorial on YouTube](https://youtu.be/DAPE9FkQ2UI)
+
+## What it does
+
 - **Quarter tones on the pads**: 24 notes to the octave, or only the notes of a scale, or ordinary semitones
 - **Lead guitar, bass and a drum kit**, all synthesised, without samples
 - **Two step sequencers of your own**, for drums and bass, that follow the meter
