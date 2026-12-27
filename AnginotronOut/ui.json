@@ -1,0 +1,9 @@
+{
+ "kit": { "theme": "mono", "accent": "ffffd60a" },
+ "style": { "background": "ff0b0b0b", "accent": "ffffd60a", "text": "ffffffff", "muted": "ffcfcfcf" },
+ "pages": [
+  { "name": "OUT", "background": "page_out.png",
+    "controls": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty",
+                 "empty", "empty", "empty", { "param": "Level", "widget": "knob" }] }
+ ]
+}

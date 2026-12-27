@@ -1,0 +1,57 @@
+Anginotron 1.3.3 and Anginotron OUT 1.0.0 - plugins for Akai MPC standalone
+by yourmind music
+========================================================================
+
+Anginotron: a quarter-tone band in one instrument. Lead guitar, bass and drums on the pads, with an odd-meter loop sequencer.
+
+This is an INSTRUMENT plugin (it makes sound and is played from the pads / keys / sequencer).
+
+HOW TO INSTALL
+--------------
+
+1. Copy both folders
+
+       "yourmind music - VST - Anginotron"          (the instrument)
+       "yourmind music - VST - Anginotron OUT"      (the effect for separate outputs)
+
+   into a folder named exactly   VST2 Plugins   at the root (top level) of a USB drive,
+   an SD card, or the MPC's internal drive. Create the "VST2 Plugins" folder if it does not
+   exist yet. The result should look like this:
+
+       <drive>/VST2 Plugins/yourmind music - VST - Anginotron/plugin.json
+       <drive>/VST2 Plugins/yourmind music - VST - Anginotron/version.xml
+       <drive>/VST2 Plugins/yourmind music - VST - Anginotron/VST/...
+
+   If an older Anginotron folder is there, replace it. Your projects keep working.
+
+   Keep the folder names exactly as they are - the MPC uses them to find the plugins.
+
+2. On the MPC, open   Preferences > Enhancements (Beta)   and switch on both
+   "Enable Enhancements" and "External Plugin Support". Plug in the drive (or restart the MPC if the
+   plugin does not appear).
+
+3. The plugin now appears in the plugin browser under   "External Plugins".
+   Create a Plugin program and pick it from the list - then play it from the pads or a keyboard.
+   "Anginotron OUT" is among the insert effects of a track. MANUAL.md explains both.
+
+TO UNINSTALL
+------------
+
+Delete the two "yourmind music - VST - Anginotron" folders from "VST2 Plugins". Projects that used the plugin will
+still open, but the plugin's sound/effect will be missing.
+
+PLEASE READ - IMPORTANT
+-----------------------
+
+* Third-party plugins are NOT supported by inMusic / Akai. If something goes wrong, inMusic
+  support cannot help with it.
+* A plugin runs inside the MPC software. A faulty plugin can make the MPC freeze or crash.
+  SAVE YOUR WORK OFTEN, and do not rely on third-party plugins for a live show until you
+  have tested them thoroughly.
+* Requires MPC OS 3.10.1 or later. Older MPC OS versions ignore this folder entirely;
+  update the MPC first (Preferences > Info shows the version).
+* External plugins must be enabled on the device: Preferences > Enhancements (Beta) >
+  Enable Enhancements and External Plugin Support. Until both are on, the plugin stays hidden.
+* If the MPC crashes or the plugin never appears, remove the folder from "VST2 Plugins"
+  and restart the MPC.
+

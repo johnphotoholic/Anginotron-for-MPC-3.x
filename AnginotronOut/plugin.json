@@ -1,0 +1,23 @@
+{
+  "name": "Anginotron OUT",
+  "manufacturer": "yourmind music",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "YmAo",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "knobs": [
+    { "parameter": 0, "label": "Instrument" },
+    { "parameter": 1, "label": "Mode" },
+    { "parameter": 2, "label": "Level" }
+  ],
+  "file32": "VST/anginotron-out-arm32.so",
+  "file64": "VST/anginotron-out-arm64.so",
+  "description": "Brings one instrument of Anginotron onto the track this effect is inserted on, for its own effects and fader.",
+  "author": "yourmind music",
+  "url": "",
+  "license": "MIT"
+}

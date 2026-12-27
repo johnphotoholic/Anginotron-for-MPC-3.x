@@ -1,0 +1,449 @@
+{
+ "kit": {
+  "theme": "mono",
+  "accent": "ffffd60a"
+ },
+ "qlinkGroups": "columns",
+ "style": {
+  "background": "ff0b0b0b",
+  "accent": "ffffd60a",
+  "text": "ffffffff",
+  "muted": "ffcfcfcf"
+ },
+ "pages": [
+  {
+   "name": "PLAY",
+   "background": "page_play.png",
+   "art": [
+    {
+     "image": "player_gtr.png",
+     "x": 663,
+     "y": 45,
+     "w": 216,
+     "h": 408,
+     "param": "Show Guitar",
+     "frames": 7
+    },
+    {
+     "image": "player_tri.png",
+     "x": 879,
+     "y": 45,
+     "w": 166,
+     "h": 408,
+     "param": "Show Triangle",
+     "frames": 14
+    },
+    {
+     "image": "player_drm.png",
+     "x": 1045,
+     "y": 45,
+     "w": 216,
+     "h": 408,
+     "param": "Show Drums",
+     "frames": 8
+    }
+   ],
+   "controls": [
+    {
+     "param": "Pads",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Lead",
+     "widget": "fader"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Layout",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Guitars",
+     "widget": "fader"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Root",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Bass",
+     "widget": "fader"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Scale",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Drums",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "GENERATE",
+   "background": "page_seq.png",
+   "art": [
+    {
+     "image": "meter_strip.png",
+     "x": 983,
+     "y": 160,
+     "w": 278,
+     "h": 292,
+     "param": "Meter",
+     "frames": 13
+    }
+   ],
+   "controls": [
+    "empty",
+    {
+     "param": "Riff",
+     "widget": "knob"
+    },
+    {
+     "param": "Bass Loop",
+     "widget": "switch"
+    },
+    {
+     "param": "Meter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Start",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Density",
+     "widget": "knob"
+    },
+    {
+     "param": "Drum Loop",
+     "widget": "switch"
+    },
+    "empty",
+    {
+     "param": "Drum Feel",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Swing",
+     "widget": "knob"
+    },
+    {
+     "param": "Guitar 1",
+     "widget": "switch"
+    },
+    "empty",
+    {
+     "param": "Loop Build",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Root Move",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Guitar 2",
+     "widget": "switch"
+    }
+   ]
+  },
+  {
+   "name": "DRUM SEQ",
+   "background": "page_drumseq.png",
+   "controls": [
+    "empty"
+   ]
+  },
+  {
+   "name": "BASS SEQ",
+   "background": "page_bassseq.png",
+   "controls": [
+    "empty"
+   ]
+  },
+  {
+   "name": "TRIANGLE",
+   "background": "page_triangle.png",
+   "controls": [
+    {
+     "param": "Tri Level",
+     "widget": "fader"
+    },
+    {
+     "param": "Tri Plays",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Wail Level",
+     "widget": "fader"
+    },
+    {
+     "param": "Gags",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Tri Tune",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Tri Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Wail Tune",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Animation",
+     "widget": "switch"
+    },
+    {
+     "param": "Tri Ring",
+     "widget": "knob"
+    },
+    {
+     "param": "Tri Echo",
+     "widget": "knob"
+    },
+    {
+     "param": "Wail Length",
+     "widget": "knob"
+    },
+    "empty",
+    {
+     "param": "Tri Bright",
+     "widget": "knob"
+    },
+    "empty",
+    {
+     "param": "Wail Vibrato",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "GUITAR",
+   "background": "page_guitar.png",
+   "controls": [
+    {
+     "param": "Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Release",
+     "widget": "knob"
+    },
+    {
+     "param": "Ring Mod",
+     "widget": "knob"
+    },
+    {
+     "param": "Riff Bends",
+     "widget": "knob"
+    },
+    {
+     "param": "Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Palm Mute",
+     "widget": "knob"
+    },
+    {
+     "param": "Ring Freq",
+     "widget": "knob"
+    },
+    {
+     "param": "Staccato",
+     "widget": "knob"
+    },
+    {
+     "param": "Pick Pos",
+     "widget": "knob"
+    },
+    {
+     "param": "Slide",
+     "widget": "knob"
+    },
+    {
+     "param": "Tremolo",
+     "widget": "knob"
+    },
+    {
+     "param": "Sub Octave",
+     "widget": "knob"
+    },
+    {
+     "param": "Octave Fuzz",
+     "widget": "knob"
+    },
+    {
+     "param": "Bend Range",
+     "widget": "knob"
+    },
+    {
+     "param": "Delay",
+     "widget": "knob"
+    },
+    {
+     "param": "Ring Sweep",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "RHYTHM",
+   "background": "page_rhythm.png",
+   "controls": [
+    {
+     "param": "Bass Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Kick Tune",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Kit Crunch",
+     "widget": "knob"
+    },
+    {
+     "param": "Volume",
+     "widget": "fader"
+    },
+    {
+     "param": "Bass Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Kit Tune",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Kit Width",
+     "widget": "knob"
+    },
+    {
+     "param": "Attack",
+     "widget": "knob"
+    },
+    {
+     "param": "Bass Release",
+     "widget": "knob"
+    },
+    {
+     "param": "Snare Snap",
+     "widget": "knob"
+    },
+    {
+     "param": "Room",
+     "widget": "knob"
+    },
+    "empty",
+    {
+     "param": "Bass Sub",
+     "widget": "knob"
+    },
+    {
+     "param": "Damping",
+     "widget": "knob"
+    },
+    {
+     "param": "Humanize",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "OWN RIFF",
+   "background": "page_steps.png",
+   "controls": [
+    {
+     "param": "Step 1",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 2",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 3",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 4",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 5",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 6",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 7",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 8",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 9",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 10",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 11",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 12",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 13",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 14",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 15",
+     "widget": "knob"
+    },
+    {
+     "param": "Step 16",
+     "widget": "knob"
+    }
+   ]
+  }
+ ]
+}
